@@ -1,0 +1,50 @@
+
+
+
+" MERCI Adrien j'ai compris beaucoup chose pendant le rettreapage merci " 
+
+
+
+
+
+
+Partie 1 — Connaissances
+
+1. Comment afficher toutes les informations d’une table ? (syntaxe complète)
+```sql
+SELECT * FROM nom_table;
+```
+
+2. Quelle commande permet de sélectionner la base de données à utiliser ?
+```sql
+USE nom_base;
+```
+
+3. Expliquer quelle est la différence entre SELECT * et SELECT colonne ?
+`SELECT *` affiche toutes les colonnes de la table, tandis que `SELECT colonne` ne récupère que la ou les colonnes indiquées.
+
+4. Quel terme permet de ne pas afficher les doublons ? Donnez un exemple
+```sql
+SELECT DISTINCT ville FROM clients;
+```
+
+5. Quel mot-clé permet de filtrer les résultats ?
+```sql
+WHERE
+```
+
+6. Comment rechercher une valeur partielle dans une colonne ? Donnez un exemple
+```sql
+SELECT * FROM clients WHERE nom LIKE '%dup%';
+```
+
+7. Quelle est la différence entre AND et OR ?
+`AND` impose que toutes les conditions soient vraies, alors que `OR` accepte qu’au moins une condition soit vraie.
+
+8. Quelle fonction permet de compter le nombre de lignes ?
+```sql
+SELECT COUNT(*) FROM nom_table;
+```
+
+9. Quelle est la différence entre DROP et DELETE
+`DELETE` supprime des lignes dans une table, alors que `DROP` supprime entièrement la table ou l’objet de la base de données.

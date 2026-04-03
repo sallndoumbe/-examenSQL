@@ -1,0 +1,37 @@
+
+Écrivez les requêtes SQL correspondantes :
+
+10. Afficher tous les utilisateurs.
+```sql
+SELECT * FROM users;
+```
+
+11. Afficher uniquement le nom des utilisateurs.
+```sql
+SELECT name FROM users;
+```
+
+12. Afficher les utilisateurs qui ont plus de 25 ans.
+```sql
+SELECT * FROM users WHERE age > 25;
+```
+
+13. Afficher les utilisateurs qui habitent à Paris.
+```sql
+SELECT * FROM users WHERE city = 'Paris';
+```
+
+14. Afficher les utilisateurs qui ont "Mar" dans le nom ou le prénom.
+```sql
+SELECT * FROM users WHERE name LIKE '%Mar%' OR firstname LIKE '%Mar%';
+```
+
+15. Afficher les utilisateurs qui habitent à Marseille ou Lille et qui ont entre 18 et 30 ans.
+```sql
+SELECT * FROM users WHERE city IN ('Marseille', 'Lille') AND age BETWEEN 18 AND 30;
+```
+
+16. Afficher les utilisateurs triés par âge du plus grand au plus petit.
+```sql
+SELECT * FROM users ORDER BY age DESC;
+```
